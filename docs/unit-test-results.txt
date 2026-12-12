@@ -1,0 +1,56 @@
+
+> auracard@2.0.0 test
+> node --test tests/core.test.mjs
+
+TAP version 13
+# Subtest: default normalization
+ok 1 - default normalization
+  ---
+  duration_ms: 3.993567
+  type: 'test'
+  ...
+# Subtest: malformed configuration is bounded
+ok 2 - malformed configuration is bounded
+  ---
+  duration_ms: 0.841056
+  type: 'test'
+  ...
+# Subtest: all six worlds are unique
+ok 3 - all six worlds are unique
+  ---
+  duration_ms: 1.44988
+  type: 'test'
+  ...
+# Subtest: random output stays valid
+ok 4 - random output stays valid
+  ---
+  duration_ms: 10.021348
+  type: 'test'
+  ...
+# Subtest: correct format dimensions
+ok 5 - correct format dimensions
+  ---
+  duration_ms: 2.75872
+  type: 'test'
+  ...
+# Subtest: safe filename
+ok 6 - safe filename
+  ---
+  duration_ms: 0.566882
+  type: 'test'
+  ...
+# Subtest: GIF signature and trailer
+ok 7 - GIF signature and trailer
+  ---
+  duration_ms: 2.314909
+  type: 'test'
+  ...
+1..7
+# tests 7
+# suites 0
+# pass 7
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 295.934954
